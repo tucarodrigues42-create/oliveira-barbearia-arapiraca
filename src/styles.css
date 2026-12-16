@@ -332,6 +332,8 @@ h2 { font-stretch: 112%; text-transform: none; }
 .footer-link svg { width: 18px; height: 18px; }
 .footer-link:hover { text-decoration: underline; text-underline-offset: 4px; }
 .footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding-block: 20px 32px; border-top: 1px solid var(--border); font-size: 13px; color: var(--muted-foreground); }
+.footer-credit { padding-block: 8px 20px; text-align: center; text-wrap: balance; font-size: 13px; line-height: 2; color: var(--muted-foreground); }
+.footer-credit a { padding: 14px 4px; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
 
 /* Barra fixa (celular) */
 .sticky-bar { display: none; }
