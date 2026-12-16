@@ -972,6 +972,17 @@ function Index() {
           <span>© {new Date().getUTCFullYear()} Oliveira Barbearia · CNPJ 59.631.144/0001-99</span>
           <span>Agendamento online pelo Cash Barber.</span>
         </div>
+        <p className="container footer-credit">
+          Site feito por{" "}
+          <a
+            href="https://wa.me/5582999429024?text=Ol%C3%A1%2C%20Arthur!%20Vi%20o%20site%20da%20Oliveira%20Barbearia%20e%20quero%20uma%20p%C3%A1gina%20como%20essa%20para%20o%20meu%20neg%C3%B3cio."
+            target="_blank"
+            rel="noopener"
+          >
+            ACUT.PAGES
+          </a>{" "}
+          · Quer um site assim? É só chamar
+        </p>
       </footer>
 
       <div className="sticky-bar">
